@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Student Profile{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/pelec3.css' %}">
+
+<div class="profile-container">
+
+    <a href="{% url 'PELEC_3:student_list' %}" class="back-link">
+        ← Back to Student Directory
+    </a>
+
+    <section class="profile-header">
+        <div class="avatar profile-avatar avatar-blue">JD</div>
+
+        <div class="profile-heading">
+            <span class="eyebrow">STUDENT PROFILE</span>
+            <h1>Juan Dela Cruz</h1>
+            <p>Student ID: 2026-001</p>
+            <span class="status enrolled">Enrolled</span>
+        </div>
+
+        <div class="profile-course">
+            <span>PROGRAM</span>
+            <h3>BS Information Technology</h3>
+            <p>First Year Student</p>
+        </div>
+    </section>
+
+    <section class="information-card">
+        <div class="info-heading">
+            <div class="info-icon">01</div>
+            <div>
+                <h2>Personal Information</h2>
+                <p>Basic information about the student.</p>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div><span>First Name</span><p>Juan</p></div>
+            <div><span>Middle Name</span><p>Anderson</p></div>
+            <div><span>Last Name</span><p>Dela Cruz</p></div>
+            <div><span>Date of Birth</span><p>January 15, 2007</p></div>
+            <div><span>Gender</span><p>Male</p></div>
+            <div><span>Nationality</span><p>Filipino</p></div>
+            <div><span>Email Address</span><p>juan.delacruz@email.com</p></div>
+            <div><span>Contact Number</span><p>0912 345 6789</p></div>
+            <div class="full-width"><span>Home Address</span><p>Lucena City, Quezon, Philippines</p></div>
+        </div>
+    </section>
+
+    <section class="information-card">
+        <div class="info-heading">
+            <div class="info-icon">02</div>
+            <div>
+                <h2>Educational Background</h2>
+                <p>Previous academic records.</p>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div><span>Previous School</span><p>Lucena National High School</p></div>
+            <div><span>Last Grade Completed</span><p>Grade 12</p></div>
+            <div><span>Strand</span><p>ICT</p></div>
+            <div><span>Graduation Year</span><p>2026</p></div>
+        </div>
+    </section>
+
+    <section class="information-card">
+        <div class="info-heading">
+            <div class="info-icon">03</div>
+            <div>
+                <h2>Family Background</h2>
+                <p>Parent and guardian information.</p>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div><span>Father's Name</span><p>Roberto Dela Cruz</p></div>
+            <div><span>Mother's Name</span><p>Elizabeth Dela Cruz</p></div>
+            <div><span>Guardian</span><p>Roberto Dela Cruz</p></div>
+            <div><span>Emergency Contact</span><p>0918 765 4321</p></div>
+        </div>
+    </section>
+
+    <section class="information-card">
+        <div class="info-heading">
+            <div class="info-icon">04</div>
+            <div>
+                <h2>Enrollment Information</h2>
+                <p>Current academic enrollment details.</p>
+            </div>
+        </div>
+
+        <div class="info-grid">
+            <div><span>Student ID</span><p>2026-001</p></div>
+            <div><span>Program</span><p>BS Information Technology</p></div>
+            <div><span>Year Level</span><p>First Year</p></div>
+            <div><span>Academic Year</span><p>2026-2027</p></div>
+            <div><span>Enrollment Date</span><p>June 15, 2026</p></div>
+            <div><span>Enrollment Status</span><p class="enrollment-text">Enrolled</p></div>
+        </div>
+    </section>
+
+</div>
+{% endblock %}

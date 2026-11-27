@@ -1,0 +1,168 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ profile.name }} | Facebook{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/itps2.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="profile-page">
+
+    <!-- COVER PHOTO -->
+    <div class="cover-photo">
+        <button class="cover-btn">📷 Edit Cover Photo</button>
+    </div>
+
+    <!-- PROFILE HEADER -->
+    <div class="profile-header">
+
+        <div class="profile-main">
+
+            <div class="profile-picture">
+
+                {% if profile.profile_picture %}
+                    <img src="{{ profile.profile_picture.url }}"
+                         alt="Profile Picture">
+                {% else %}
+                    <div class="default-avatar">
+                        {{ profile.name|first|upper }}
+                    </div>
+                {% endif %}
+
+            </div>
+
+            <div class="profile-info">
+                <h1>{{ profile.name }}</h1>
+                <p>0 friends</p>
+                <p class="bio">{{ profile.bio }}</p>
+            </div>
+
+        </div>
+
+        <div class="profile-actions">
+            <button class="add-story">+ Add to Story</button>
+            <button class="edit-profile"
+                    onclick="document.getElementById('edit-form').scrollIntoView({behavior:'smooth'})">
+                ✎ Edit Profile
+            </button>
+        </div>
+
+    </div>
+
+    <!-- PROFILE NAVIGATION -->
+    <div class="profile-tabs">
+        <a href="#" class="active">Posts</a>
+        <a href="#">About</a>
+        <a href="#">Friends</a>
+        <a href="#">Photos</a>
+        <a href="#">Videos</a>
+        <a href="#">More ▾</a>
+    </div>
+
+    <!-- PROFILE CONTENT -->
+    <div class="profile-content">
+
+        <!-- INTRODUCTION -->
+        <div class="intro-card">
+
+            <h2>Intro</h2>
+
+            <p class="intro-bio">{{ profile.bio }}</p>
+
+            <button class="edit-details"
+                    onclick="document.getElementById('edit-form').scrollIntoView({behavior:'smooth'})">
+                Edit Details
+            </button>
+
+            <div class="intro-item">
+                <span>♧</span>
+                Digital Creator
+            </div>
+
+            <div class="intro-item">
+                <span>📍</span>
+                Lives in the Philippines
+            </div>
+
+        </div>
+
+        <!-- POSTS -->
+        <div class="posts-section">
+
+            <div class="post-create">
+                <h3>Posts</h3>
+
+                <div class="post-input">
+                    <div class="small-avatar">
+                        {{ profile.name|first|upper }}
+                    </div>
+                    <input type="text"
+                           placeholder="What's on your mind?">
+                </div>
+
+                <div class="post-options">
+                    <span>📹 Live Video</span>
+                    <span>🖼 Photo/Video</span>
+                    <span>😊 Feeling/Activity</span>
+                </div>
+            </div>
+
+            <div class="post-create">
+                <h3>Photos</h3>
+
+                {% if profile.profile_picture %}
+                    <img class="photo-preview"
+                         src="{{ profile.profile_picture.url }}"
+                         alt="Your uploaded profile photo">
+                {% else %}
+                    <p class="empty-message">
+                        No photos available yet.
+                    </p>
+                {% endif %}
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- EDIT PROFILE FORM -->
+    <div class="edit-card" id="edit-form">
+
+        <h2>Edit Profile</h2>
+        <p>Update your profile information and picture.</p>
+
+        <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <label>Full Name</label>
+            {{ form.name }}
+
+            <label>Bio</label>
+            {{ form.bio }}
+
+            <label>Profile Picture</label>
+            {{ form.profile_picture }}
+
+            {% if profile.profile_picture %}
+                <p class="current-photo">
+                    Current picture:
+                    <img src="{{ profile.profile_picture.url }}"
+                         alt="Current profile picture">
+                </p>
+            {% endif %}
+
+            <button type="submit" class="save-btn">
+                Save Changes
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

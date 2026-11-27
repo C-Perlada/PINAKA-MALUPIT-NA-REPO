@@ -1,0 +1,9 @@
+from django.urls import path
+from . import views
+
+app_name = 'ITPS_1'
+
+urlpatterns = [
+    path('', views.login_page, name='login'),
+    path('register/', views.register_page, name='register'),
+]

@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8faf9;
+    color: #263142;
+}
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 360px;
+    background-color: #ffffff;
+    border: 1px solid #e6e9ed;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.form-card h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    color: #263142;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 7px;
+    color: #263142;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    height: 42px;
+    border: 1px solid #d9dee5;
+    border-radius: 7px;
+    padding: 0 12px;
+    gap: 10px;
+}
+
+.input-wrapper:focus-within {
+    border-color: #168343;
+}
+
+.input-wrapper span {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.input-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 12px;
+    color: #263142;
+    background: transparent;
+}
+
+.input-wrapper input::placeholder {
+    color: #8993a3;
+}
+
+.form-group small {
+    display: block;
+    font-size: 10px;
+    color: #87909e;
+    margin-top: 7px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 12px 0 18px;
+}
+
+.remember input,
+.terms input {
+    accent-color: #168343;
+}
+
+.remember label {
+    font-size: 11px;
+    color: #475569;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 42px;
+    background-color: #168343;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #116b35;
+}
+
+.bottom-text {
+    text-align: center;
+    font-size: 11px;
+    color: #87909e;
+    margin-top: 22px;
+}
+
+.bottom-text a {
+    color: #168343;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.bottom-text a:hover {
+    text-decoration: underline;
+}
+
+/* REGISTER PAGE */
+
+.register-card {
+    max-width: 390px;
+    padding: 28px 30px;
+}
+
+.register-card h2 {
+    margin-bottom: 22px;
+}
+
+.register-card .form-group {
+    margin-bottom: 14px;
+}
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.terms input {
+    margin-top: 2px;
+}
+
+.terms label {
+    font-size: 10px;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.register-card .bottom-text {
+    margin-top: 35px;
+}
+
+.error-message {
+    background: #fff0f0;
+    color: #c62828;
+    border: 1px solid #f3cccc;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+    .form-card {
+        padding: 25px 22px;
+    }
+
+    .form-card h2 {
+        font-size: 19px;
+    }
+}

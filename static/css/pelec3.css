@@ -1,0 +1,278 @@
+
+body {
+    background: #f4f6fb;
+    color: #202b3c;
+    font-family: Arial, sans-serif;
+}
+
+.directory-container,
+.profile-container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #5574b9;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.page-header h1,
+.profile-heading h1 {
+    margin: 8px 0;
+    font-size: 32px;
+}
+
+.page-header p,
+.section-heading p,
+.info-heading p {
+    color: #8791a3;
+    margin: 5px 0;
+}
+
+.academic-year,
+.student-count {
+    background: #e8edfa;
+    color: #4d67a3;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card,
+.directory-panel,
+.profile-header,
+.information-card {
+    background: white;
+    border: 1px solid #e8ebf2;
+    border-radius: 13px;
+    padding: 24px;
+}
+
+.stat-card span,
+.info-grid span,
+.profile-course span {
+    color: #8993a5;
+    font-size: 12px;
+}
+
+.stat-card h2 {
+    font-size: 27px;
+    margin: 10px 0 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2,
+.info-heading h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.student-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 17px 5px;
+    border-top: 1px solid #edf0f5;
+    text-decoration: none;
+    color: inherit;
+    transition: background .2s;
+}
+
+.student-item:hover {
+    background: #f7f9fe;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.avatar-blue { background: #e1eaff; color: #4567ad; }
+.avatar-purple { background: #eee5ff; color: #8058b8; }
+.avatar-green { background: #e0f4e9; color: #39865c; }
+.avatar-orange { background: #fff0df; color: #b97636; }
+.avatar-pink { background: #ffe7ef; color: #b65d7b; }
+
+.student-details {
+    flex: 1;
+}
+
+.student-details h3 {
+    margin: 0 0 5px;
+    font-size: 14px;
+}
+
+.student-details p {
+    margin: 0;
+    color: #8993a5;
+    font-size: 12px;
+}
+
+.status {
+    font-size: 11px;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.enrolled {
+    background: #e4f5eb;
+    color: #318354;
+}
+
+.pending {
+    background: #fff3dc;
+    color: #ae7928;
+}
+
+.arrow {
+    font-size: 25px;
+    color: #a4adbd;
+    padding: 0 8px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #5574b9;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    font-size: 25px;
+}
+
+.profile-heading {
+    flex: 1;
+}
+
+.profile-heading p,
+.profile-course p {
+    color: #8993a5;
+    font-size: 13px;
+}
+
+.profile-course {
+    border-left: 1px solid #e8ebf2;
+    padding-left: 25px;
+}
+
+.profile-course h3 {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.information-card {
+    margin-bottom: 20px;
+}
+
+.info-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-icon {
+    background: #edf1fc;
+    color: #5574b9;
+    padding: 12px;
+    border-radius: 9px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 35px;
+}
+
+.info-grid p {
+    margin: 7px 0 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.enrollment-text {
+    color: #318354;
+}
+
+@media (max-width: 700px) {
+    .page-header,
+    .profile-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-course {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-item {
+        flex-wrap: wrap;
+    }
+
+    .student-details {
+        min-width: 150px;
+    }
+
+    .school-badge,
+    .academic-year {
+        display: none;
+    }
+}

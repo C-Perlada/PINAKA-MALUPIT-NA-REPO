@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Student Directory{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/pelec3.css' %}">
+
+<div class="directory-container">
+
+    <header class="page-header">
+        <div>
+            <span class="eyebrow">ENROLLMENT MANAGEMENT</span>
+            <h1>Student Directory</h1>
+            <p>Manage and view student enrollment records.</p>
+        </div>
+        <span class="academic-year">ACADEMIC YEAR 2026-2027</span>
+    </header>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span>Total Students</span>
+            <h2>05</h2>
+        </div>
+        <div class="stat-card">
+            <span>Enrolled</span>
+            <h2>03</h2>
+        </div>
+        <div class="stat-card">
+            <span>Pending</span>
+            <h2>02</h2>
+        </div>
+    </div>
+
+    <section class="directory-panel">
+        <div class="section-heading">
+            <div>
+                <h2>Students</h2>
+                <p>Select a student to view their information.</p>
+            </div>
+            <span class="student-count">05 RECORDS</span>
+        </div>
+
+        <div class="student-list">
+
+            <a href="{% url 'PELEC_3:student_profile' %}" class="student-item">
+                <div class="avatar avatar-blue">JD</div>
+                <div class="student-details">
+                    <h3>Juan Dela Cruz</h3>
+                    <p>2026-001 · BS Information Technology</p>
+                </div>
+                <span class="status enrolled">Enrolled</span>
+                <span class="arrow">›</span>
+            </a>
+
+            <a href="{% url 'PELEC_3:student_profile' %}" class="student-item">
+                <div class="avatar avatar-purple">MS</div>
+                <div class="student-details">
+                    <h3>Maria Santos</h3>
+                    <p>2026-002 · BS Computer Science</p>
+                </div>
+                <span class="status enrolled">Enrolled</span>
+                <span class="arrow">›</span>
+            </a>
+
+            <a href="{% url 'PELEC_3:student_profile' %}" class="student-item">
+                <div class="avatar avatar-green">AR</div>
+                <div class="student-details">
+                    <h3>Angela Reyes</h3>
+                    <p>2026-003 · BS Information Technology</p>
+                </div>
+                <span class="status pending">Pending</span>
+                <span class="arrow">›</span>
+            </a>
+
+            <a href="{% url 'PELEC_3:student_profile' %}" class="student-item">
+                <div class="avatar avatar-orange">PM</div>
+                <div class="student-details">
+                    <h3>Paolo Mendoza</h3>
+                    <p>2026-004 · BS Information Systems</p>
+                </div>
+                <span class="status enrolled">Enrolled</span>
+                <span class="arrow">›</span>
+            </a>
+
+            <a href="{% url 'PELEC_3:student_profile' %}" class="student-item">
+                <div class="avatar avatar-pink">SC</div>
+                <div class="student-details">
+                    <h3>Sofia Castillo</h3>
+                    <p>2026-005 · BS Computer Science</p>
+                </div>
+                <span class="status pending">Pending</span>
+                <span class="arrow">›</span>
+            </a>
+
+        </div>
+    </section>
+
+</div>
+{% endblock %}
